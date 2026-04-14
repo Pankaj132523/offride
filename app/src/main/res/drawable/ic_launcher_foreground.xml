@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  OffRide launcher icon — foreground layer.
+  Classic bullet/cruiser motorcycle silhouette facing right.
+
+  Canvas : 108 × 108 dp  (standard adaptive-icon foreground size)
+  Safe zone : 18–90 on each axis (always visible regardless of mask shape)
+
+  Elements (drawn back-to-front):
+    1. Motorcycle body  — classic teardrop tank + seat + frame
+    2. Rear wheel ring  — even-odd fill punches a hub hole through body
+    3. Front wheel ring — same
+    4. Headlight outer  — orange chrome nacelle
+    5. Headlight inner  — warm cream glow
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+      ── BODY ──────────────────────────────────────────────────────────────
+      Path traces the outer silhouette clockwise:
+        rear axle → up rear spring → seat → teardrop tank peak → front tank
+        → headstock → front fork → front axle → frame rail → rear axle
+      The characteristic high teardrop tank peak (≈ y 24) gives the icon its
+      instantly recognisable classic-bullet profile.
+    -->
+    <path
+        android:fillColor="#FF6600"
+        android:pathData="
+            M 32,73
+            C 26,67 22,61 22,55
+            C 22,49 26,45 32,43
+            C 36,41 40,41 44,41
+            C 48,39 52,35 56,29
+            C 59,25 64,23 68,27
+            C 72,31 76,41 78,53
+            C 79,59 80,65 80,71
+            L 80,73
+            L 64,73
+            C 54,73 44,73 36,73
+            L 32,73 Z" />
+
+    <!--
+      ── REAR WHEEL ────────────────────────────────────────────────────────
+      Two concentric circles with evenOdd fill = annulus (spoke wheel ring).
+      Centre (32, 73)  outer r = 12  inner r = 7  → ring width = 5 dp
+      The inner dark hole punches through the body, making the wheel ring
+      clearly visible even where the body overlaps the top of the wheel.
+    -->
+    <path
+        android:fillColor="#FF6600"
+        android:fillType="evenOdd"
+        android:pathData="
+            M 20,73 A 12,12 0 1 0 44,73 A 12,12 0 1 0 20,73 Z
+            M 25,73 A  7, 7 0 1 0 39,73 A  7, 7 0 1 0 25,73 Z" />
+
+    <!--
+      ── FRONT WHEEL ───────────────────────────────────────────────────────
+      Same as rear. Centre (76, 73)  outer r = 12  inner r = 7
+    -->
+    <path
+        android:fillColor="#FF6600"
+        android:fillType="evenOdd"
+        android:pathData="
+            M 64,73 A 12,12 0 1 0 88,73 A 12,12 0 1 0 64,73 Z
+            M 69,73 A  7, 7 0 1 0 83,73 A  7, 7 0 1 0 69,73 Z" />
+
+    <!--
+      ── HEADLIGHT ─────────────────────────────────────────────────────────
+      Classic round chrome nacelle mounted on the front fork.
+      Outer ring: slightly lighter orange to simulate chrome.
+      Inner disc: warm cream — the actual lens glow.
+      Centre (83, 51).
+    -->
+    <path
+        android:fillColor="#FF8C33"
+        android:pathData="M 76,51 A 7,7 0 1 0 90,51 A 7,7 0 1 0 76,51 Z" />
+
+    <path
+        android:fillColor="#FFF8E0"
+        android:pathData="M 79,51 A 4,4 0 1 0 87,51 A 4,4 0 1 0 79,51 Z" />
+
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme for the Compose activity. Compose handles all real styling.
+         windowBackground is set to match our dark Surface (#1A1A1A) so there
+         is no white flash while Compose finishes loading on startup. -->
+    <style name="Theme.Offride" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#1A1A1A</item>
+    </style>
+</resources>

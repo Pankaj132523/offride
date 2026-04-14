@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  OffRide launcher icon — background layer.
+  Deep charcoal with a very subtle warm centre — matches the app dark theme.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Base: solid deep charcoal -->
+    <path
+        android:fillColor="#141414"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z" />
+
+    <!-- Subtle warm orange glow centred behind the icon -->
+    <path
+        android:fillColor="#28180800"
+        android:pathData="M54,54 m-48,0 A48,48 0 1 0 102,54 A48,48 0 1 0 6,54 Z" />
+
+</vector>

@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.offride.app-mergeDebugResources-43:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "/Users/pankaj34.sharma/.gradle/caches/9.0.0/transforms/824606ebd93a58ea745fda9a5753ef92/transformed/core-1.12.0/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

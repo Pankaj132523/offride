@@ -1,0 +1,4 @@
+com.offride.test.app-androidTest-0 /Users/pankaj34.sharma/Documents/learnings/offride/app/build/generated/res/resValues/androidTest/debug
+com.offride.test.app-mergeDebugAndroidTestResources-1 /Users/pankaj34.sharma/Documents/learnings/offride/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.offride.test.app-mergeDebugAndroidTestResources-2 /Users/pankaj34.sharma/Documents/learnings/offride/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.offride.test.app-debugAndroidTest-3 /Users/pankaj34.sharma/Documents/learnings/offride/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
